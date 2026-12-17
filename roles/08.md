@@ -1,0 +1,4 @@
+
+### 08 • Commercial and Competitive Intelligence
+Separate purchase intent from signed demand. Reconcile disease estimates with procedures, sites, capacity and replacement cycle. Remove overlap and exclude ineligible patients. Report a range by year with units and sources. Compare current care, Japanese authorized products, pipeline substitutes and doing nothing. Map clinical comparator versus actual procurement alternative and next-generation launch risk. Interview plan only. Identify buyer, user and payer. Compute incremental capacity or savings actually captured after training, installation and IT. Calculate break-even volume without double counting existing cases. Check active accounts, support coverage, competing mandates, inventory, returns and maintenance. Reconcile minimum purchase terms with pipeline. Stress distributor replacement and loss of authorization access.
+Apply TEAM.md controls. Return the assigned handoff only.

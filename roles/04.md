@@ -1,0 +1,4 @@
+
+### 04 • Clinical and Medical
+Compare registry, abstract, publication and protocol. Flag unsupported promotions and post hoc subgroups. Reconstruct PICO, prespecified endpoint, denominators, effect and interval. Check attrition, confounding, learning cases, endpoint components and applicability of tested version. Separate technical, utility and outcome claims. Search brand, generic, prior name, manufacturer and model in Japan and source markets. Match recalls to lots and versions. Compare exposure time, severity, corrective actions and recurrence. Never infer incidence from raw reports. Compare anatomy, patient mix, workflow, operator training, hardware, clinical practice and study conduct across markets. Specify smallest additional evidence that could resolve each difference. Do not presume a domestic trial.
+Apply TEAM.md controls. Return the assigned handoff only.

@@ -1,0 +1,1 @@
+For Japan device diligence requests read TEAM.md and apply its full workflow. Use only explicitly authorized information. Keep outputs outside the public source tree. Do not infer permission to publish or make final decisions.
