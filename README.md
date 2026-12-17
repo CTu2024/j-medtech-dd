@@ -1,6 +1,6 @@
 # J-MedTech DD • Japan medical device investment diligence
 
-Version 0.1.0 | Pre-validation research prototype | English reports, Japanese primary sources
+Version 0.2.0 | Pre-validation research prototype | English reports, Japanese primary sources
 
 ## Start without code
 
@@ -24,8 +24,8 @@ TEAM.md is the complete portable workflow. It contains 10 research agents, four 
 
 See VALIDATION.md before real-world use. This prototype does not provide medical, financial or legal advice. Preserve corrections and decisions in your organization's controlled records.
 
-## Optional developer mode
+## Version 0.2.0 • Historical reviews
 
-Python 3.10+ with no packages. Run `python3 -m unittest` for offline routing tests. These use fake responses. For a paid model run set OPENAI_API_KEY and OPENAI_MODEL privately in your environment. Use a Responses API model with sufficient context. Prepare a short UTF-8 public evidence pack with question, cutoff, version and numbered excerpts with locators. Remove sponsor forecasts for blind analysis. Run `python3 run.py ../public.txt ../review01 --send-public-pack`. This sends the pack and generated work to OpenAI in 17 separate, potentially billable requests. No web retrieval, background monitoring, document ingestion service or independent technical tests. Store=false does not guarantee absence of provider logs. Do not submit confidential information. Failure stops the run and may still incur costs. Read Investment-Committee-Support.md first, then review each handoff. Separate requests still share a model. Check citations and rerun calculations independently.
+For a real benchmark use [the controlled workflow](CONTROLLED.md). A normal chat cannot enforce blinding. The Python runner now requires curated JSON instead of free text. It defaults to offline checks. The optional Codex CLI and API modes are experimental. Local source excerpts, arithmetic inputs and metadata must be prepared and verified by a custodian.
 
-MIT license applies to the project only. External sources remain subject to their own terms. Contributions should include synthetic tests and a source date for rule changes. Keep cases outside the checkout.
+Use [the validation plan](VALIDATION.md) to score outcomes. No investment accuracy or time-saving claim is established. The MIT license covers this repository, not third-party sources.

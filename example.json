@@ -1,0 +1,71 @@
+{
+  "product": "Synthetic device",
+  "version": "V1",
+  "approval": "DEMO-123",
+  "indication": "Illustrative indication",
+  "cutoff": "2025-01-01",
+  "records": [
+    {
+      "product": "Synthetic device",
+      "version": "V1",
+      "approval": "DEMO-123",
+      "indication": "Illustrative indication",
+      "id": "P1",
+      "kind": "coverage",
+      "available": "2024-11-01",
+      "effective": "2025-01-01",
+      "decision": "B2",
+      "url": "https://example.org/fiction",
+      "locator": "Synthetic row 1",
+      "snapshot": "Fictional entry DEMO-123 B2",
+      "quote": "Fictional entry DEMO-123 B2",
+      "sha256": "d89da71e42593c21bb95aa2aaffdaeb4554b8151393c02c591f1c8eb2f77e842"
+    },
+    {
+      "id": "S1",
+      "kind": "sponsor",
+      "available": "2024-01-01",
+      "text": "FORECAST-MARKER"
+    },
+    {
+      "id": "F1",
+      "kind": "source",
+      "available": "2026-01-01",
+      "quote": "LATE-MARKER"
+    },
+    {
+      "id": "O1",
+      "kind": "outcome",
+      "available": "2024-01-01",
+      "quote": "SEALED-MARKER"
+    }
+  ],
+  "checks": {
+    "rates": [
+      5,
+      10
+    ],
+    "cohorts": [
+      100,
+      4,
+      3
+    ],
+    "prices": [
+      1000,
+      600
+    ],
+    "discount": 0.1,
+    "cash": [
+      [
+        0,
+        1,
+        -100
+      ],
+      [
+        1,
+        0.5,
+        220
+      ]
+    ]
+  }
+}
