@@ -51,14 +51,8 @@ def run(case,call):
 
 
 def codex(ins,data):
-    with tempfile.TemporaryDirectory() as d:
-        cmd=['codex','exec','--ephemeral','--sandbox','read-only','--skip-git-repo-check',
-             '-c','web_search="disabled"','-']
-        proc=subprocess.run(cmd,input=ins+'\n'+data,text=True,cwd=d,
-                            capture_output=True,timeout=300)
-        if proc.returncode:
-            raise RuntimeError("Codex failed. Check local login and availability. "+proc.stderr[-250:])
-        return proc.stdout.strip()
+    from bench import invoke
+    return invoke(ins,data)[0]
 
 
 def request(ins,data):

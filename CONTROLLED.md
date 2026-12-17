@@ -31,3 +31,15 @@ Choose one. Both send user data to a service and may consume account limits or i
     python3 score.py ../trial02 9 12 --minutes 35 --cost 2.50
 
 Example counts only. Enter independently supported claims followed by total audited claims. Omit unknown cost or minutes. Open reviewed.html. Errors = audited minus supported. This is claim support, not recall or investment accuracy. Retain a separate issue log with missed critical issues, false positives, reviewer and model settings per VALIDATION.md. The scorer refuses offline runs. Never share case folders publicly.
+
+## Comparing one, five and seventeen roles
+
+Use a clean, authorized PUBLIC case, with sponsor estimates removed from every arm. Review the pack and metadata for outcomes, hidden forecasts and later facts. To rehearse without sending data, run:
+
+    python3 bench.py ../public-case.json ../benchmark01
+
+For a live comparison append --send-public-pack. This requests **46 Codex sessions**, consumes plan capacity, and may incur charges depending on account settings. The workflow requests gpt-6.3-astra and low reasoning for every arm. It records requested settings, not backend proof. macOS preference is the ChatGPT bundled CLI. JMED_CODEX overrides with a trusted absolute executable path. Other installations fall back to PATH when the bundle is absent. No global settings change.
+
+A is one reviewer. B combines clinical/engineering, regulatory/payment, commercial/finance, independent challenge and integration. C runs all 17 assignments. Hold evidence constant. Each arm has a 350-word target for its final brief. Arm order reverses on repeat. Only the final papers should go to a blinded scorer. Compare separate issue logs and verify claims against sources.
+
+Rerun the same command to reuse checkpointed calls after an interruption. Trust only private, unmodified checkpoints. Use a fresh directory after any change. usage.json contains provider counters and summed successful CLI call time by completed arm. Cached input is included in input, reasoning is included in output. Do not add them twice. Missing counters stay null. Failed calls, retries, manual review and waiting for quota are excluded. The ordinary run.py command has no per-role token log. Smoke-test a single invocation before budgeting a benchmark. This mode is experimental.

@@ -29,3 +29,5 @@ See VALIDATION.md before real-world use. This prototype does not provide medical
 For a real benchmark use [the controlled workflow](CONTROLLED.md). A normal chat cannot enforce blinding. The Python runner now requires curated JSON instead of free text. It defaults to offline checks. The optional Codex CLI and API modes are experimental. Local source excerpts, arithmetic inputs and metadata must be prepared and verified by a custodian.
 
 Use [the validation plan](VALIDATION.md) to score outcomes. No investment accuracy or time-saving claim is established. The MIT license covers this repository, not third-party sources.
+
+For the experimental 1 / 5 / 17 architecture comparison, see [benchmark instructions](CONTROLLED.md#comparing-one-five-and-seventeen-roles). The offline rehearsal uses no model calls.
