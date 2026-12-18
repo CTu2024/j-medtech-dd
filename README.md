@@ -1,5 +1,7 @@
 # J-MedTech DD • Japan medical device investment diligence
 
+**Volunteer testers:** [Live validation guide](experimental/dynamic-dd/LIVE_VALIDATION.md) · [Feedback form](experimental/dynamic-dd/VALIDATION_FEEDBACK.md).
+
 ## Experimental risk-scalable DD architecture
 
 A separate [dynamic DD pilot](experimental/dynamic-dd/README.md) retains three core roles and activates additional specialists only when risk or complexity justifies them. It includes reusable skills, explicit routing and configurable estimated budget safeguards. Run from the experimental directory; the existing workflow below remains available and is not replaced. Offline tests pass; live validation and actual credit accounting remain pending.

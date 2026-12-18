@@ -9,6 +9,10 @@ Use a single scalable architecture, not a fixed headcount. Three core **roles** 
 
 Live execution also requires a human-confirmed scope file: copy templates/scope.example.json, fill each product/version × indication × territory, cutoff, decision, modality/claimed stage and actual source permission; confirm it only after human review. Pass `--scope /private/scope.json` to the controller. Unknown stage is allowed but is not proof of phase. Optional source_windows in scope map exact packet locator labels to vetted Python character offsets [start, end); with a complete index for a specialist request, only those excerpts plus scope are provided. If incomplete, the full authorized packet is provided and the routing log records that fact. Do not supply a misleading excerpt or unauthorized data. The case owner must validate cutoff and permissions; the controller cannot authenticate these.
 
+## Volunteer testing
+
+Start with the [live validation guide](LIVE_VALIDATION.md) and return the [feedback form](VALIDATION_FEEDBACK.md) privately to the repository owner.
+
 ## Release status
 
 Experimental supervised pilot, not production-ready. Offline controller tests only; live dynamic dispatch, telemetry and real-asset quality remain unvalidated. Actual subscription credit savings are not established. Model access varies by runtime and the listed rate card is a dated estimate, not a universal price. All real source packets, outputs and usage logs must stay outside the repository. Existing workflows remain available.
