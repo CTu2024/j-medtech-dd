@@ -1,0 +1,13 @@
+# Shared controls (adapted from original TEAM.md)
+The 17 roles are now mapped to 13 skills. In a frozen benchmark, use only admissible supplied sources. Do not contact anyone or publish. In full diligence, keep independent evidence, claim IDs, negative evidence, conflicts, dates/version, provenance, translation, closure tests and named human owners; hold for material unknown safety, quality, data integrity, authorization, rights, economics or deal viability. No score overrides a gate; no physical, legal or regulatory conclusion beyond evidence. Leave actual human authority pending. Roles 12/14 get no sponsor forecast or lead thesis before independent challenge. Escalate external verification and commitments to humans. Reconcile every verified change into memo and forecasts. Use A routine AI / B AI-led human-reviewed / C human-led AI-assisted / D human decision. Full memo: decision, scope log, evidence ledger, gate register, economics, pending human review. For historical screen, assignment length supersedes full deliverable length; prepare internal checks separately when permitted.
+
+## Device-specific routing
+- **AI software** — Freeze model and threshold. Check patient-level split, leakage, ground truth, external Japan sites, scanner drift, reader comparison, false alerts and update controls. Check whether workflow savings survive integration.
+- **IVD** — Use Japan IVD-specific classification and coverage sources. Separate analytical validity, clinical validity and utility. Check specimen handling, lot variation, cutoffs and spectrum effects.
+- **Companion diagnostic** — Link test version, drug label, biomarker cutoff, assay concordance and Japan testing access. Stress drug-launch delay and limited testing capacity.
+- **Implant** — Examine sizing, long-term failure, censoring, revision, competing death, operator experience and registry follow-up. Quantify liability tail separately from patent term.
+- **Robotics** — Calculate procedures per installed unit, uptime, consumable attachment, training and switching costs. Audit maintenance and staffing commitments.
+- **Combination** — Map each component, intended principal action, responsible entity, interface hazards, label dependencies and unresolved Japanese jurisdiction. Request written classification rationale.
+- **Cybersecurity** — Review authorized defensive assurance records, software inventory, patch support, incident response, vendor dependencies and end-of-life plan. Escalate gaps without testing live systems.
+- **Human factors** — Identify critical tasks, representative users, foreseeable errors and mitigations. Check Japanese labeling, simulated use and residual risks after training.
+

@@ -1,0 +1,10 @@
+{
+  "case_id": "SYNTHETIC-EXAMPLE",
+  "cutoff": "2026-12-18",
+  "decision": "Review eligibility for a bounded nonconfidential next step",
+  "source_permission": "public-only",
+  "scope_confirmed": false,
+  "assets": [
+    {"product_version": "unknown", "indication": "unknown", "territory": "unknown", "claimed_stage": "unknown", "modality": "unknown"}
+  ]
+}

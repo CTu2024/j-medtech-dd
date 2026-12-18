@@ -1,0 +1,22 @@
+{
+  "domain": "Japanese medical-device DD",
+  "core_skills": [
+    "medtech-screening",
+    "medtech-evidence-data-room",
+    "medtech-committee-integration"
+  ],
+  "review_skills": {
+    "evidence-verifier": "medtech-evidence-verification",
+    "red-team": "medtech-thesis-challenge"
+  },
+  "specialist_skills": [
+    "medtech-clinical-evidence",
+    "medtech-commercial-competition",
+    "medtech-finance-transaction",
+    "medtech-ip-legal-rights",
+    "medtech-japan-regulatory",
+    "medtech-japan-reimbursement",
+    "medtech-manufacturing-quality",
+    "medtech-technology-engineering"
+  ]
+}

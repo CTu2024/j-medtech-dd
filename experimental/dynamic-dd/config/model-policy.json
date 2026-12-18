@@ -1,0 +1,70 @@
+{
+  "schema_version": 2,
+  "speed": "standard",
+  "roles": {
+    "lead-dd": {
+      "model": "gpt-6.2-sol",
+      "effort": "medium"
+    },
+    "evidence-verifier": {
+      "model": "gpt-6.2-sol",
+      "effort": "medium"
+    },
+    "red-team": {
+      "model": "gpt-6.2-sol",
+      "effort": "medium"
+    }
+  },
+  "optional_models": {
+    "administrative": "gpt-6-luna",
+    "extraction": "gpt-6.1-terra",
+    "complex_escalation": "gpt-6.3-astra"
+  },
+  "rates_as_of": "2026-12-18",
+  "credits_per_million": {
+    "gpt-6-luna": [
+      2.5,
+      0.25,
+      12.5
+    ],
+    "gpt-6.1-terra": [
+      25,
+      1.25,
+      125
+    ],
+    "gpt-6.2-sol": [
+      50,
+      2.5,
+      250
+    ],
+    "gpt-6.3-astra": [
+      200,
+      10,
+      1000
+    ]
+  },
+  "limits": {
+    "max_calls": 12,
+    "max_specialists": 6,
+    "soft_credit_limit": 30,
+    "reserve_by_model": {
+      "gpt-6.2-sol": 3,
+      "gpt-6.3-astra": 12,
+      "gpt-6.1-terra": 1.5,
+      "gpt-6-luna": 0.15
+    },
+    "timeout_seconds": 150,
+    "max_revisions": 1
+  },
+  "note": "Provisional. Credit-equivalent cost only; no provider hard cap. Standard speed only. Do not substitute missing telemetry.",
+  "specialist_models": {
+    "sol": {
+      "model": "gpt-6.2-sol",
+      "effort": "medium"
+    },
+    "astra": {
+      "model": "gpt-6.3-astra",
+      "effort": "high"
+    }
+  }
+}
