@@ -1,4 +1,6 @@
 # Japan medical-device dynamic DD — experimental candidate
+
+**New experimental model portability:** [connect Claude, Gemini or compatible hosted/local models](MODEL_PORTABILITY.md). Existing Codex workflow is preserved. Offline tests only; live endpoints are unvalidated.
 Use a single scalable architecture, not a fixed headcount. Three core **roles** persist; calls and optional specialists scale with risk. All 17 original role briefs remain in 13 reusable skills; original five/17 variants and prior three-role fixed prototype remain separate fallbacks. Historical validation of a predecessor does not validate this implementation.
 - Read AGENTS.md and docs/dynamic-routing.md; use docs/shared-controls.md and the existing clinical/regulatory gates.
 - Scope source packet, question, jurisdiction, version, cutoff, owner and permitted evidence. No keys, future outcomes or prior memos in role input.

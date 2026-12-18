@@ -1,5 +1,7 @@
 # J-MedTech DD • Japan medical device investment diligence
 
+**New experimental model portability:** [connect Claude, Gemini or compatible hosted/local models](experimental/dynamic-dd/MODEL_PORTABILITY.md). Existing Codex workflow is preserved. Offline tests only; live endpoints are unvalidated.
+
 **Volunteer testers:** [Live validation guide](experimental/dynamic-dd/LIVE_VALIDATION.md) · [Feedback form](experimental/dynamic-dd/VALIDATION_FEEDBACK.md).
 
 ## Experimental risk-scalable DD architecture

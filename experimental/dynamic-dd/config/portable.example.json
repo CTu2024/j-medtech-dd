@@ -1,0 +1,22 @@
+{
+  "profiles": {
+    "my_model": {
+      "protocol": "openai-compatible",
+      "base_url": "http://127.0.0.1:11434/v1",
+      "model": "REPLACE_WITH_EXACT_MODEL_ID",
+      "reported_model": "REPLACE_WITH_EXACT_RESPONSE_MODEL_ID",
+      "key_env": "",
+      "max_output_tokens": 4096,
+      "reserve_tokens": 30000,
+      "max_input_bytes": 150000,
+      "qualification": {"level": 4, "status": "evaluation-only", "reference": "Unqualified; target level 4 for supervised testing only"},
+      "remote_approved": false,
+      "output_limit_field": "max_tokens"
+    }
+  },
+  "roles": {"lead-dd": "my_model", "evidence-verifier": "my_model", "red-team": "my_model"},
+  "specialists": {"standard": "my_model", "escalation": "my_model"},
+  "limits": {"max_calls": 12, "max_specialists": 6, "token_budget": 240000, "timeout_seconds": 150},
+  "public_evidence_only": true,
+  "evaluation_only": true
+}
