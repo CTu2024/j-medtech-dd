@@ -7,3 +7,5 @@ For each risk: ID, status (covered / missing / unsupported / not applicable with
 - Rights, quality/manufacturing, safety, commercial assumptions and decision-changing omissions.
 - Source traceability and cutoff; no unsupported factual assertion.
 - Explicit human decision authority and material escalation.
+
+- Product-specific regulatory precedent: verified current-at-cutoff official decision and evidence package, exact-scope applicability/bridge, credible alternatives, actual versus proposed regulator agreement, and forecast impact. Missing material precedent or unsupported extrapolation blocks verified clearance.
