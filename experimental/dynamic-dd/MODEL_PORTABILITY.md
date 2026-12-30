@@ -78,3 +78,7 @@ Before raising a qualification status, define pass/fail criteria and representat
 ## What is validated
 
 Offline fixture tests cover protocol request/response normalization, safety checks, configuration, mock smoke receipts, controller flow, usage and budget reservations. They do not establish real API access, actual price, model quality, local model hardware requirements or cross-model equivalence. The next step is one approved synthetic smoke test in each available real environment, then one bounded case with an independent reference. No claim of credit savings or provider qualification is warranted yet.
+
+## Regulatory precedent gate (all providers and manual chats)
+
+Before estimating clinical phases, approval route, schedule or development cost, follow the mandatory Product-specific regulatory precedent gate in docs/shared-controls.md. The same gate is included in every core role prompt through the controller. For packet-only providers, supply authorized, current-at-cutoff official precedent excerpts before execution; no tool browsing is implied. Manual reviewers must receive the same rule and source packet. Use templates/regulatory-precedent.md, independently audit applicability and challenge both generic over-conservatism and unsupported shortcuts. HOLD material pathway-dependent conclusions when the source or bridge is not verified.
